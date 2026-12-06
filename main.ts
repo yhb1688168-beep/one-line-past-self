@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Past me: do not put $5,000 into the coin a stranger in a Telegram group shilled you — it is down 90% by Tuesday and your rent is due Friday.";
+  "Past me: don't put $5,000 into the coin a stranger in a Telegram group shilled you — it's down 90% by Tuesday and your rent is due Friday.";
 const MAX_CHARS = 280;
 
 const line = LINE.trim();
